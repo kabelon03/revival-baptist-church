@@ -622,6 +622,9 @@ async def health():
 
 app.include_router(api_router)
 
+from dashboard import build_router
+app.include_router(build_router(db, verify_admin))
+
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
