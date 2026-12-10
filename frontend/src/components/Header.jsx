@@ -15,7 +15,8 @@ import {
   Home, 
   Users, 
   ClipboardCheck, 
-  History, 
+  History,
+  TrendingUp, 
   Settings,
   LogOut,
   ChevronDown
@@ -32,6 +33,7 @@ const Header = () => {
     { path: "/members", label: "Members", icon: Users },
     { path: "/attendance", label: "Take Attendance", icon: ClipboardCheck },
     { path: "/history", label: "History", icon: History },
+    { path: "/insights", label: "Insights", icon: TrendingUp },
     { path: "/settings", label: "Settings", icon: Settings },
   ];
 

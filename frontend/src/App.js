@@ -11,6 +11,7 @@ import Members from "@/pages/Members";
 import TakeAttendance from "@/pages/TakeAttendance";
 import AttendanceHistory from "@/pages/AttendanceHistory";
 import Settings from "@/pages/Settings";
+import Insights from "@/pages/Insights";
 
 // Components
 import Header from "@/components/Header";
@@ -156,6 +157,16 @@ function App() {
               <ProtectedRoute>
                 <AppLayout>
                   <Settings />
+                </AppLayout>
+              </ProtectedRoute>
+            }
+          />
+                    <Route
+            path="/insights"
+            element={
+              <ProtectedRoute>
+                <AppLayout>
+                  <Insights />
                 </AppLayout>
               </ProtectedRoute>
             }
